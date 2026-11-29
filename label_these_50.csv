@@ -1,56 +1,51 @@
 control_id,description,my_label
-CTL-190,The team reviews loan setup data against the signed agreement monthly and retains a dated checklist in the loan servicing system.,Good
-CTL-124,Head of KYC Operations reviews new customer identity documents weekly and retains a ticket with approval in the KYC case management system.,"Needs fix
-"
-CTL-186,Payments Operations Manager reviews outgoing payments above the approval limit periodically and retains a ticket with approval in the payments platform.,"Needs
-fix"
+CTL-190,The team reviews loan setup data against the signed agreement monthly and retains a dated checklist in the loan servicing system.,Needs fix
+CTL-124,Head of KYC Operations reviews new customer identity documents weekly and retains a ticket with approval in the KYC case management system.,Good
+CTL-186,Payments Operations Manager reviews outgoing payments above the approval limit periodically and retains a ticket with approval in the payments platform.,Needs fix
 CTL-214,Loan Servicing Manager reviews loan setup data against the signed agreement weekly and retains a dated checklist in the loan servicing system.,Good
-CTL-107,Loan Servicing Manager reviews loan setup data against the signed agreement daily in the loan servicing system.," Needs
-fix"
-CTL-128,AML Compliance Lead reviews transaction monitoring alerts daily and retains an exception report.,"Needs
-fix"
+CTL-107,Loan Servicing Manager reviews loan setup data against the signed agreement daily in the loan servicing system.,Good
+CTL-128,AML Compliance Lead reviews transaction monitoring alerts daily and retains an exception report.,Good
 CTL-177,Loan Servicing Manager reviews loan setup data against the signed agreement quarterly and retains a signed review log in the loan servicing system.,Good
-CTL-074,The team reviews transaction monitoring alerts monthly and retains a signed review log in the alert management system.,good
-CTL-276,AML Compliance Lead ensures appropriate transaction monitoring alerts monthly and retains a signed review log in the alert management system.,"Needs fix
-"
-CTL-243,AML Compliance Lead reviews transaction monitoring alerts weekly and retains a ticket with approval in the alert management system.,Needs fix
+CTL-074,The team reviews transaction monitoring alerts monthly and retains a signed review log in the alert management system.,Needs fix
+CTL-276,AML Compliance Lead ensures appropriate transaction monitoring alerts monthly and retains a signed review log in the alert management system.,Needs fix
+CTL-243,AML Compliance Lead reviews transaction monitoring alerts weekly and retains a ticket with approval in the alert management system.,Good
 CTL-267,Disputes Team Lead reviews open customer disputes against the deadline periodically and retains a ticket with approval.,Needs fix
-CTL-148,Loan Servicing Manager reviews loan setup data against the signed agreement weekly.,good
+CTL-148,Loan Servicing Manager reviews loan setup data against the signed agreement weekly.,Good
 CTL-300,The team ensures appropriate loan setup data against the signed agreement periodically and retains an exception report.,Needs fix
 CTL-059,AML Compliance Lead reviews transaction monitoring alerts monthly in the alert management system.,Good
 CTL-123,Disputes Team Lead reviews open customer disputes against the deadline monthly in the disputes workflow tool.,Good
 CTL-079,AML Compliance Lead reviews transaction monitoring alerts weekly in the alert management system.,Good
 CTL-012,The team reviews new customer identity documents monthly and retains an exception report in the KYC case management system.,Needs fix
-CTL-168,Disputes Team Lead reviews open customer disputes against the deadline weekly and retains an exception report in the disputes workflow tool.,Needs fix
-CTL-221,Loan Servicing Manager reviews loan setup data against the signed agreement daily and retains a dated checklist in the loan servicing system.,Needs fix
+CTL-168,Disputes Team Lead reviews open customer disputes against the deadline weekly and retains an exception report in the disputes workflow tool.,Good
+CTL-221,Loan Servicing Manager reviews loan setup data against the signed agreement daily and retains a dated checklist in the loan servicing system.,Good
 CTL-030,Payments Operations Manager reviews outgoing payments above the approval limit monthly and retains a dated checklist in the payments platform.,Good
-CTL-028,Head of KYC Operations reviews new customer identity documents weekly and retains an exception report in the KYC case management system.,Needs fix
-CTL-111,Payments Operations Manager reviews outgoing payments above the approval limit quarterly and retains an exception report in the payments platform.,Good
-CTL-252,Disputes Team Lead reviews open customer disputes against the deadline daily and retains a dated checklist in the disputes workflow tool.,Needs fix
-CTL-013,Payments Operations Manager ensures appropriate outgoing payments above the approval limit daily in the payments platform.,Good
+CTL-028,Head of KYC Operations reviews new customer identity documents weekly and retains an exception report in the KYC case management system.,Good
+CTL-111,Payments Operations Manager reviews outgoing payments above the approval limit quarterly and retains an exception report in the payments platform.,good
+CTL-252,Disputes Team Lead reviews open customer disputes against the deadline daily and retains a dated checklist in the disputes workflow tool.,Good
+CTL-013,Payments Operations Manager ensures appropriate outgoing payments above the approval limit daily in the payments platform.,Needs fix
 CTL-106,The team ensures appropriate loan setup data against the signed agreement weekly in the loan servicing system.,Needs fix
-CTL-019,The team reviews open customer disputes against the deadline quarterly and retains a dated checklist in the disputes workflow tool.,Good
-CTL-298,Head of KYC Operations reviews new customer identity documents periodically and retains a dated checklist in the KYC case management system.,Good
+CTL-019,The team reviews open customer disputes against the deadline quarterly and retains a dated checklist in the disputes workflow tool.,Needs fix
+CTL-298,Head of KYC Operations reviews new customer identity documents periodically and retains a dated checklist in the KYC case management system.,Needs fix
 CTL-091,The team reviews open customer disputes against the deadline monthly and retains a dated checklist in the disputes workflow tool.,Needs fix
-CTL-294,AML Compliance Lead reviews transaction monitoring alerts daily and retains a ticket with approval in the alert management system.,Needs fix
-CTL-185,The team reviews transaction monitoring alerts weekly and retains a dated checklist.,Good
+CTL-294,AML Compliance Lead reviews transaction monitoring alerts daily and retains a ticket with approval in the alert management system.,Good
+CTL-185,The team reviews transaction monitoring alerts weekly and retains a dated checklist.,Needs fix
 CTL-140,The team reviews new customer identity documents periodically and retains an exception report in the KYC case management system.,Needs fix
-CTL-249,AML Compliance Lead ensures appropriate transaction monitoring alerts quarterly and retains a ticket with approval in the alert management system.,Good
-CTL-230,Payments Operations Manager reviews outgoing payments above the approval limit periodically in the payments platform.,Good
-CTL-060,Disputes Team Lead reviews open customer disputes against the deadline monthly and retains a signed review log in the disputes workflow tool.,Needs fix
+CTL-249,AML Compliance Lead ensures appropriate transaction monitoring alerts quarterly and retains a ticket with approval in the alert management system.,Needs fix
+CTL-230,Payments Operations Manager reviews outgoing payments above the approval limit periodically in the payments platform.,Needs fix
+CTL-060,Disputes Team Lead reviews open customer disputes against the deadline monthly and retains a signed review log in the disputes workflow tool.,Good
 CTL-052,The team reviews loan setup data against the signed agreement quarterly and retains an exception report in the loan servicing system.,Needs fix
-CTL-089,Head of KYC Operations reviews new customer identity documents monthly in the KYC case management system.,Needs fix
+CTL-089,Head of KYC Operations reviews new customer identity documents monthly in the KYC case management system.,Good
 CTL-096,Payments Operations Manager reviews outgoing payments above the approval limit monthly and retains an exception report in the payments platform.,Good
-CTL-165,Payments Operations Manager reviews outgoing payments above the approval limit weekly and retains a dated checklist in the payments platform.,Needs fix
-CTL-081,Loan Servicing Manager reviews loan setup data against the signed agreement monthly in the loan servicing system.,Needs fix
+CTL-165,Payments Operations Manager reviews outgoing payments above the approval limit weekly and retains a dated checklist in the payments platform.,Good
+CTL-081,Loan Servicing Manager reviews loan setup data against the signed agreement monthly in the loan servicing system.,Good
 CTL-218,Disputes Team Lead reviews open customer disputes against the deadline daily in the disputes workflow tool.,Good
-CTL-222,Loan Servicing Manager reviews loan setup data against the signed agreement weekly and retains a dated checklist in the loan servicing system.,Needs fix
+CTL-222,Loan Servicing Manager reviews loan setup data against the signed agreement weekly and retains a dated checklist in the loan servicing system.,Good
 CTL-229,Loan Servicing Manager reviews loan setup data against the signed agreement periodically and retains an exception report in the loan servicing system.,Needs fix
 CTL-192,Loan Servicing Manager reviews loan setup data against the signed agreement daily.,Good
-CTL-005,AML Compliance Lead ensures appropriate transaction monitoring alerts periodically in the alert management system.,Good
-CTL-071,The team reviews loan setup data against the signed agreement periodically and retains a ticket with approval in the loan servicing system.,Good
-CTL-223,The team reviews new customer identity documents periodically in the KYC case management system.,Good
+CTL-005,AML Compliance Lead ensures appropriate transaction monitoring alerts periodically in the alert management system.,Needs fix
+CTL-071,The team reviews loan setup data against the signed agreement periodically and retains a ticket with approval in the loan servicing system.,Needs fix
+CTL-223,The team reviews new customer identity documents periodically in the KYC case management system.,Needs fix
 CTL-250,Payments Operations Manager reviews outgoing payments above the approval limit monthly in the payments platform.,Needs fix
 CTL-162,Loan Servicing Manager reviews loan setup data against the signed agreement daily in the loan servicing system.,Needs fix
 CTL-017,Loan Servicing Manager ensures appropriate loan setup data against the signed agreement periodically and retains a dated checklist.,Needs fix
-CTL-209,The team reviews loan setup data against the signed agreement periodically and retains a signed review log in the loan servicing system.,Good
+CTL-209,The team reviews loan setup data against the signed agreement periodically and retains a signed review log in the loan servicing system.,Needs fix
